@@ -1,4 +1,3 @@
-```markdown
 # 🏋️ Diamond Gym SaaS - Fitness Membership Platform
 
 Website penawaran layanan berbasis langganan (*SaaS*) untuk pusat kebugaran (gym), lengkap dengan pilihan paket membership, informasi fasilitas unggulan, dan testimoni member.
